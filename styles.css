@@ -1,0 +1,281 @@
+/* ============== BASE STYLES ============== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #2d5a27 0%, #1a3518 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ============== MAIN CONTAINER ============== */
+.container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+}
+
+/* ============== HEADER ============== */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #2d5a27;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.header .subtitle {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ============== SECTIONS ============== */
+.section {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ============== SKILL LEVEL SELECTION ============== */
+.skill-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skill-option {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.skill-option input[type="radio"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+    accent-color: #2d5a27;
+}
+
+.skill-option label {
+    cursor: pointer;
+    font-size: 15px;
+    color: #444;
+}
+
+/* ============== DISTANCE INPUT ============== */
+.distance-input-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.distance-input {
+    width: 100px;
+    padding: 12px 15px;
+    font-size: 20px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.distance-input:focus {
+    border-color: #2d5a27;
+}
+
+.distance-label {
+    font-size: 18px;
+    color: #666;
+}
+
+/* ============== PUTT BUTTON ============== */
+.putt-button {
+    width: 100%;
+    padding: 18px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #4CAF50 0%, #2d5a27 100%);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 20px;
+}
+
+.putt-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(45, 90, 39, 0.4);
+}
+
+.putt-button:active {
+    transform: translateY(0);
+}
+
+/* ============== RESULTS SECTION ============== */
+.results-section {
+    text-align: center;
+}
+
+.odds-display {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.odds-item {
+    text-align: center;
+}
+
+.odds-item .label {
+    font-size: 12px;
+    color: #888;
+    display: block;
+}
+
+.odds-item .value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.result-display {
+    font-size: 36px;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+
+.result-display.waiting {
+    color: #999;
+    background: #f0f0f0;
+}
+
+.result-display.one-putt {
+    color: #2e7d32;
+    background: #e8f5e9;
+}
+
+.result-display.two-putt {
+    color: #f57c00;
+    background: #fff3e0;
+}
+
+.result-display.three-putt {
+    color: #c62828;
+    background: #ffebee;
+}
+
+/* ============== STATISTICS SECTION ============== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+.stat-item .count {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.stat-item .label {
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+}
+
+.stat-item.one-putt .count { color: #2e7d32; }
+.stat-item.two-putt .count { color: #f57c00; }
+.stat-item.three-putt .count { color: #c62828; }
+
+.stats-summary {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+.summary-item {
+    text-align: center;
+}
+
+.summary-item .value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2d5a27;
+}
+
+.summary-item .label {
+    font-size: 11px;
+    color: #888;
+}
+
+/* ============== RESET BUTTON ============== */
+.reset-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    color: #666;
+    background: #e9ecef;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.reset-button:hover {
+    background: #dee2e6;
+}
+
+/* ============== ERROR MESSAGE ============== */
+.error-message {
+    color: #c62828;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+    display: none;
+}
+
+.error-message.show {
+    display: block;
+}
